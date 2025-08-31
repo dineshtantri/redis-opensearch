@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(docker build:*)",
+      "Bash(docker search:*)",
+      "Bash(docker run:*)",
+      "Bash(docker logs:*)",
+      "Bash(pip install:*)",
+      "Bash(docker exec:*)",
+      "Bash(docker cp:*)",
+      "Bash(telnet:*)",
+      "Bash(docker restart:*)",
+      "Bash(docker stop:*)",
+      "Bash(docker rm:*)",
+      "Bash(rm:*)",
+      "Bash(curl:*)",
+      "Bash(unzip:*)",
+      "Bash(docker-compose:*)"
+    ],
+    "additionalDirectories": [
+      "C:\\c\\Users\\dtant\\Desktop\\MyProjects"
+    ]
+  }
+}
